@@ -1,0 +1,2 @@
+# OG-Lucky-Block
+OG LUCKY BLOCK SCRİPT
